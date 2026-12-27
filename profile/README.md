@@ -4,4 +4,12 @@
 
 Apps for mobile, desktop and web
 
-[Website](https://enum.ee/) · [App support](https://enum.ee/support.html) · [Ko-fi](https://ko-fi.com/enumee)
+[Website](https://enum.ee/) · [Our apps](https://enum.ee/apps.html)
+
+## Help and feedback
+
+[Get help](https://enum.ee/support.html) with an app or [send feedback](https://enum.ee/feedback.html) to share an idea or report a bug privately.
+
+## Support our work
+
+If you enjoy our apps, you can [help fund development](https://enum.ee/contribute.html) through GitHub Sponsors or Ko-fi.
