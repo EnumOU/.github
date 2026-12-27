@@ -4,4 +4,4 @@
 
 Apps for mobile, desktop and web
 
-[Website](https://enum.ee/) · [App support](https://enum.ee/support.html) · [support@enum.ee](mailto:support@enum.ee)
+[Website](https://enum.ee/) · [App support](https://enum.ee/support.html)
