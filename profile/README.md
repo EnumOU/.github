@@ -4,4 +4,4 @@
 
 Apps for mobile, desktop and web
 
-[Website](https://enum.ee/) · [App support](https://enum.ee/support.html)
+[Website](https://enum.ee/) · [App support](https://enum.ee/support.html) · [Ko-fi](https://ko-fi.com/enumee)
