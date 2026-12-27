@@ -2,6 +2,6 @@
 
 **Enum OÜ** was founded in 2017. We publish our own apps and work directly with teams on theirs.
 
-We build web and mobile apps with React and Flutter, write backend services in Kotlin and run them on AWS.
+Apps for mobile, desktop and web
 
 [Website](https://enum.ee/) · [App support](https://enum.ee/support.html) · [support@enum.ee](mailto:support@enum.ee)
