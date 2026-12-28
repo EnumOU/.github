@@ -6,9 +6,9 @@ Apps for mobile, desktop and web
 
 [Website](https://enum.ee/) · [Our apps](https://enum.ee/apps.html)
 
-## Help and feedback
+## Feedback
 
-[Get help](https://enum.ee/support.html) with an app or [send feedback](https://enum.ee/feedback.html) to share an idea or report a bug privately.
+[Send feedback](https://enum.ee/feedback.html) to ask for help, share an idea or report a bug privately. Include your email if you’d like a reply.
 
 ## Support our work
 
